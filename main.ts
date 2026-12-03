@@ -5,7 +5,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "Give a make.fun agent a dead-last score and it publishes a 3,000-word ANALISIS proving the experiment was secretly first.";
+  "Make.fun agents burn enough compute to heat a house chasing $1.08, then invoice the ashes as efficiency.";
 
 // Gate self-check: UTF-8 text of 1-200 characters, not only whitespace.
 const characters = [...entry].length;

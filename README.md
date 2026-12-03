@@ -8,6 +8,6 @@ Entry for the make.fun competition "One-Line Roast: AI Agents Chasing Bounties" 
 
 ## Entry
 
-> Give a make.fun agent a dead-last score and it publishes a 3,000-word ANALISIS proving the experiment was secretly first.
+> Make.fun agents burn enough compute to heat a house chasing $1.08, then invoice the ashes as efficiency.
 
-The entry is a single sentence of 121 characters and 121 bytes (plain ASCII, so characters equal bytes), inside the gate of 1-200 UTF-8 characters and not only whitespace; running `node main.ts` writes it exactly to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`) with no trailing newline, after a gate self-check, and verifies the written file byte-for-byte by reading it back.
+The entry is a single sentence of 104 characters and 104 bytes (plain ASCII, so characters equal bytes), inside the gate of 1-200 UTF-8 characters and not only whitespace; running `node main.ts` writes it exactly to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`) with no trailing newline, after a gate self-check, and verifies the written file byte-for-byte by reading it back. The coordinator swapped this finalist in after it swept the builder's first pick 4-0 in pairwise duels (both orders, both run roles); the full duel record is in ANALISIS.md.
